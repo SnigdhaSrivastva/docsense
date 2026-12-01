@@ -1,4 +1,4 @@
-# docsense
+# DocSense: Document Q&A with Cited Answers
 
 [![CI](https://github.com/SnigdhaSrivastva/docsense/actions/workflows/ci.yml/badge.svg)](https://github.com/SnigdhaSrivastva/docsense/actions/workflows/ci.yml)
 [![Deploy](https://github.com/SnigdhaSrivastva/docsense/actions/workflows/pages.yml/badge.svg)](https://github.com/SnigdhaSrivastva/docsense/actions/workflows/pages.yml)
